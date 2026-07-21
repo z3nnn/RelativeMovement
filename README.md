@@ -17,7 +17,7 @@ Both tools subtract the displacement of the container from each tracked object, 
 
 **NucTrack (1D)**
 - Reads segmentation stacks (`segmito.tif`) and MTrackJ trajectory files (`.mdf`)
-- Extracts the mitochondrial skeleton frame-by-frame using the Howe gradient transform + morphological thinning with MATLAB-exact LUTs
+- Extracts the mitochondrial skeleton frame-by-frame using the Howe gradient transform + morphological thinning with MATLAB LUTs
 - Projects each nucleoid onto the skeleton and computes geodesic distances to both endpoints (A, B) and the midpoint
 - Generates:
   - `tabla_resultados.csv` — 25-column table with relative positions and geodesic distances
@@ -37,8 +37,8 @@ Both tools subtract the displacement of the container from each tracked object, 
 
 ## Requirements
 
-- [Fiji](https://fiji.sc/) (any distribution; tested on Fiji with Java 8 and Java 21)
-- MTrackJ plugin (included in Fiji) — for generating `.mdf` track files in the 1D case
+- [Fiji](https://fiji.sc/) (any distribution; tested on Fiji with Java 8)
+- MTrackJ plugin from ImageScience
 
 ---
 
